@@ -2,14 +2,13 @@ return {
 	name = "teehee",
 	sound_maps = {
 		{
-			auto_command = "InsertCharPre",
-			key_map = {
+			autocommand = "InsertCharPre",
+			keymap = {
 				mode = "i",
-				key_chord = "<BS>"
+				keychord = "<BS>"
 			},
 			sounds = {
 				"999-social-credit-siren.mp3",
-				"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-e-lutador.mp3",
 				"among-us-role-reveal-sound.mp3",
 				"auughhh.mp3",
 				"bad-to-the-bone-meme.mp3",
